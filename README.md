@@ -2,7 +2,7 @@
 
 ## Oracle Database 26 (gvenzl always-free container)
 
-See `projects/practical-base/readme.md` to start the container. `setup/` runs once on database creation and `startup/` runs on every startup.
+See `projects/practical-base/readme.md` to start the container. `scripts/setup/` runs once on database creation and `scripts/startup/` runs on every startup.
 
 This repository is intended to be deployed as a docker or podman container using always free database
 
