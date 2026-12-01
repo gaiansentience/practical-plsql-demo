@@ -21,6 +21,12 @@ release branch code will be pulled into main on publication
 ## repository file structure
 
 
+/agents
+     methodology.md
+     guidelines.md
+     /skills
+
+          
 /projects
     /practical-base
         readme.md
@@ -30,27 +36,50 @@ release branch code will be pulled into main on publication
         shell-dock.sh docker specific script to open interactive session
         shell-pod.sh podman specific scrpt to open interactive session
           /setup
+               01-setup-base.sql
                /base
+                    .setup.sql
+                    create-user-devgym.sql
+                    create-user-practicalplsql.sql
+                    create-user-dev_vector.sql
+
           /startup 
+               01-startup-base.sql
                /base
+                    .startup.sql
+
   
      /practical-[topic-area]
           /setup
+               02n-setup-[topic-area]
                /[topic-area]
+                    .setup.sql
           /startup
+               02n-startup-[topic-area]
                /[topic-area]
+                    .startup.sql
 
 /scripts
+
      /base
           /setup
                /base
           /startup
                /base
+          /tests
+          /docs
 
      /[topic-area]
           /setup
                /[topic-area]
-                    /cleanup
           /startup
                /[topic-area]
           /tests
+          /docs
+     
+
+/help-setup
+     /virtualbox-
+          /host-drive-sharing
+     /docker-compose
+     /podmad-compose
