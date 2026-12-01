@@ -1,0 +1,2 @@
+CREATE USER practicalplsql IDENTIFIED BY "practicalplsql" QUOTA UNLIMITED ON USERS;
+GRANT DB_DEVELOPER_ROLE TO practicalplsql;
