@@ -1,1 +1,1 @@
-@/container-entrypoint-startdb.d/base/.startup.sql
+@./base/.startup.sql
