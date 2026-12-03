@@ -1,0 +1,26 @@
+services:
+  db:
+    image: gvenzl/oracle-free:latest
+    container_name: db
+    restart: unless-stopped
+    ports:
+      - "1521:1521"
+    # set environment variables in the container
+    environment:
+      ORACLE_PASSWORD: oracle
+      APP_USER: demo
+      APP_USER_PASSWORD: demo
+    volumes:
+      - oracle-data:/opt/oracle/oradata
+      - ./scripts/setup:/container-entrypoint-initdb.d:ro
+      - ./scripts/startup:/container-entrypoint-startdb.d:ro
+      - /home/oracle/ext-data:/home/oracle/ext-data
+    healthcheck:
+      test: ["CMD", "healthcheck.sh"]
+      interval: 30s
+      timeout: 10s
+      retries: 20
+      start_period: 60s
+
+volumes:
+  oracle-data:

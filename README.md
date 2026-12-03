@@ -1,5 +1,9 @@
 # practical-plsql-demo
 
+## Oracle Database 26 (gvenzl always-free container)
+
+See `projects/practical-base/readme.md` to start the container. `scripts/setup/` runs once on database creation and `scripts/startup/` runs on every startup.
+
 This repository is intended to be deployed as a docker or podman container using always free database
 
 When the database is initialized or started, scripts will run to setup sample schemas with data and code

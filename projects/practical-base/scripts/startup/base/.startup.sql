@@ -1,0 +1,1 @@
+prompt no startup scripts for base
